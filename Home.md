@@ -1,2 +1,2 @@
 Welcome to the checkpost wiki!
-http://jsfiddle.net/a2zdA/2/
+https://plnkr.co/edit/OXorxCd3op0UZYpQndy8?p=preview
